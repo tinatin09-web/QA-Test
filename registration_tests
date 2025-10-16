@@ -1,0 +1,111 @@
+პოზიტიური
+Test Case – რეგისტრაციის პროცესის შემოწმება
+Test Case ID: TC_REG_001
+Feature: User Registration
+Module: Authentication / Sign Up
+Priority: High
+Severity: Medium
+Description:
+შეამოწმოს, რომ რეგისტრაციის პროცესი წარმატებით სრულდება, როდესაც მომხმარებელი ავსებს ყველა სავალდებულო ველს და აჭერს ღილაკს “Create Account”.
+
+• მოწყობილობა: Lenovo 82XG, Windows 11 Home
+• ბრაუზერი: Google Chrome Version 139.0.7258.128 (Official Build) (64-bit)
+• ტესტური მონაცემები:
+•	First Name : tinatin 
+
+•	Last Name : tinatin
+•	Email Address : tinatin.example@gmail.com
+•	Password: Testing123!
+
+•	Confirm Password : Testing123!
+Steps to Reproduce:
+1.	გახსენით ვებსაიტი https://invu.ge/
+2.	დააჭირეთ ღილაკს “რეგისტრაცია” 
+3.	შეავსეთ ყველა სავალდებულო ველი სწორი მონაცემებით.
+4.	დააჭირეთ ღილაკს “Create Account”.
+Expected Result:
+რეგისტრაცია წარმატებით სრულდება — სისტემა გადადის მომხმარებლის მთავარ გვერდზე
+Postconditions:
+მომხმარებლის ახალი ანგარიში უნდა შეიქმნას ბაზაში და ავტორიზებული სტატუსით იყოს სისტემაში შესული.
+
+ინგლისურად:
+Test Case – Verify User Registration Process
+Test Case ID: TC_REG_001
+Feature: User Registration
+Module: Authentication / Sign Up
+Priority: High
+Severity: Medium
+Description:
+Verify that the registration process completes successfully when the user fills in all required fields and clicks the “Create Account” button.
+
+• Device: Lenovo 82XG, Windows 11 Home
+• Browser: Google Chrome Version 139.0.7258.128 (Official Build) (64-bit)
+• Test data:
+•	First Name : tinatin 
+
+•	Last Name : tinatin
+•	Email Address : tinatin.example@gmail.com
+•	Password: Testing123!
+
+•	Confirm Password : Testing123!
+Steps to Reproduce:
+1.	Open the website https://invu.ge/
+2.	Click on the “Sign Up” button.
+3.	Fill in all required fields with valid data.
+4.	Click on the “Create Account” button.
+Expected Result:
+The registration should complete successfully — the system redirects the user to the main dashboard or homepage.
+Postconditions:
+A new user account should be created in the database, and the user should be logged in automatically after successful registration.
+____________________
+ნეგატიური
+რეგისტრაციის შემოწმება არასწორი მონაცემებით
+Test Case ID: TC_REG_002
+Feature: რეგისტრაცია
+Module: Authentication / Sign Up
+Priority: High
+Severity: Minor
+Description:
+შემოწმდეს, რომ სისტემა აჩვენებს შესაბამის შეცდომის შეტყობინებას, როდესაც მომხმარებელი ცდილობს რეგისტრაციას არასწორი ან არასრული მონაცემებით.
+Test Data:
+•	სახელი: Tinatin
+•	ელფოსტა: tinatinexample.com 
+•	პაროლი: 123 
+Steps to Reproduce:
+1.	გახსენით ვებსაიტი https://invu.ge/
+2.	დააჭირეთ ღილაკს „რეგისტრაცია“
+3.	შეავსეთ სავალდებულო ველები ზემოთ მითითებული არასწორი მონაცემებით.
+4.	დააჭირეთ ღილაკს „Create Account“
+Expected Result:
+სისტემამ უნდა აჩვენოს შეცდომის შეტყობინებები, მაგ.:
+•	„გთხოვთ შეიყვანოთ სწორი ელფოსტის ფორმატი.“
+•	„პაროლი უნდა შეიცავდეს მინიმუმ 8 სიმბოლოს.“
+რეგისტრაცია არ უნდა დასრულდეს წარმატებით.
+Postconditions:
+სისტემამ არ უნდა შექმნას მომხმარებლის ანგარიში არასწორი მონაცემებით.
+
+ინგლისურად:
+Verify Validation Messages During Registration (Invalid Input)
+Test Case ID: TC_REG_002
+Feature: User Registration
+Module: Authentication / Sign Up
+Priority: High
+Severity: Minor
+Description:
+Verify that the system displays appropriate error messages when the user attempts to register with invalid or incomplete input.
+Test Data:
+•	Name: Tinatin
+•	Email: tinatinexample.com 
+•	Password: 123 
+Steps to Reproduce:
+1.	Open the website https://invu.ge/
+2.	Click on the “Sign Up” button.
+3.	Fill in all required fields using the invalid data above.
+4.	Click the “Create Account” button.
+Expected Result:
+The system should display clear error messages, such as:
+•	“Please enter a valid email address.”
+•	“Password must be at least 8 characters long.”
+Registration should not complete successfully.
+Postconditions:
+No new account should be created with invalid input.
